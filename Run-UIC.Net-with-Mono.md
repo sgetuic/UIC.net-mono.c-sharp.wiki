@@ -13,6 +13,30 @@ Sponsored by Microsoft, Mono is an open source implementation of Microsoft's .NE
 * Windows
 
 # How To
-1. install mono for [Linux](http://www.mono-project.com/download/#download-lin) or [windows](http://www.mono-project.com/download/#download-win)
-2. run the previously build UIC.NET solution 
+1. install mono for [Linux](https://download.mono-project.com/sources/mono/) or [windows](http://www.mono-project.com/download/#download-win)
+   1. The evaluated versions of Mono are:
+
+      * 4.6.2
+      * 4.8.1
+
+1. Build Mono
+
+   1. Download the preferred Mono version
+
+   1. Install the prerequisites and run the autogen.sh script
+        ```
+        $ sudo apt-get install automake
+        $ sudo apt-get install autoconf
+        $ sudo apt-get install libtool
+        $ ./autogen.sh
+        ``` 
+
+
+   1. Compile Mono with the Makefile
+        ```
+        $ make -j4
+        $ sudo make install -j4
+        ```
+
+1. run the previously build UIC.NET solution 
    * prompt>mono <solution path>\Uic.Net\UIC\UIC.SGeT.Launcher\bin\Debug\UIC.SGeT.Launcher.exe
